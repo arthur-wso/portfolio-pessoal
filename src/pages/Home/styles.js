@@ -11,10 +11,9 @@ export const Title = styled.h1`
     color: #fff;
     text-align: center;
     font-size: 30px;
-    padding: 20px;
+    padding: 0 20px;
     color: #93cdd4;
     text-shadow: 0 0 10px rgba(0, 229, 255, 0.9);
-    margin-bottom: 60px;
     
     @media (min-width: 760px){
         font-size: 50px;
@@ -22,13 +21,27 @@ export const Title = styled.h1`
     }
 `;
 
+export const Position = styled.p`
+    color: #b1b1b1;
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 18px;
+    padding: 0 20px;
+    font-weight: bolder;
+
+    @media (min-width: 760px){
+        font-size: 25px;
+        padding: 0;
+    }
+`;
+
 export const AboutMe = styled.h2`
     text-align: center;
-    font-size: 30px;
+    font-size: 25px;
 	margin-bottom: 10px;
 
     @media (min-width: 760px) {
-        font-size: 60px;
+        font-size: 40px;
     }
 `;
 

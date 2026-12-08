@@ -3,6 +3,7 @@ import {
 	AboutMe,
 	Container,
 	Paragraph,
+	Position,
 	Span,
 	SpanInitial,
 	Title,
@@ -12,12 +13,8 @@ function Home() {
 	return (
 		<Container>
 			<About>
-				<Title>
-					{'<Arthur Pereira/>'}
-					<br />
-					Desenvolvedor Full Stack
-					<br />
-				</Title>
+				<Title>{'<Arthur Pereira/>'}</Title>
+				<Position>Desenvolvedor Full Stack</Position>
 				<AboutMe>Sobre Mim</AboutMe>
 				<br />
 				<Paragraph>
