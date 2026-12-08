@@ -36,12 +36,18 @@ export const Position = styled.p`
 `;
 
 export const AboutMe = styled.h2`
-    text-align: center;
+    text-align: left;
+    width: calc(100% - 40px);
+    max-width: 860px;
+    margin: 0 auto 10px;
+    padding: 0 5px;
     font-size: 25px;
-	margin-bottom: 10px;
+    border-left: 5px solid #4DFFF3;
 
     @media (min-width: 760px) {
-        font-size: 40px;
+        font-size: 35px;
+        padding: 0 20px;
+        border-left-width: 7px;
     }
 `;
 
